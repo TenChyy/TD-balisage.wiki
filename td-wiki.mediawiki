@@ -1,0 +1,23 @@
+= Escalade =
+
+==<span id="titre1"></span>Titre 1==
+
+[[#titre1]]
+
+
+==Competitions==
+
+*Jeux Olympiques
+
+N'est apparu que depuis 2020
+
+#Tokyo 2020
+#Paris 2024
+==Quotations==
+
+
+==Types d'escalade==
+Tous les types d'escalade peuvent soitse pratiquer dans une salle en intérieur, soit en extérieur dans la nature à part pour l'escalade de [[td wiki#Vitesse|Vitesse]] qui n'est pratiquée que sur mur artificiel.
+===Voies===
+===Bloc===
+===<span id="Vitesse"></span>Vitesse===
