@@ -3,7 +3,7 @@
 
 ![wiki_escalade](https://github.com/user-attachments/assets/92be0608-d1a2-4746-9dde-79d4432127b4)
 
-## Table of Contents
+## Table des Matières
   * [Types d'escalade](#Types_d'escalade)
       * [Bloc](#Bloc)
       * [Voies](#Voies)
